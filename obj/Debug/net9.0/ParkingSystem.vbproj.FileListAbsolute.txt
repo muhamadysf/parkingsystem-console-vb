@@ -1,0 +1,14 @@
+D:\Work Space\Test_Interview\Parking System\SystemParking\ParkingSystem\bin\Debug\net9.0\ParkingSystem.exe
+D:\Work Space\Test_Interview\Parking System\SystemParking\ParkingSystem\bin\Debug\net9.0\ParkingSystem.deps.json
+D:\Work Space\Test_Interview\Parking System\SystemParking\ParkingSystem\bin\Debug\net9.0\ParkingSystem.runtimeconfig.json
+D:\Work Space\Test_Interview\Parking System\SystemParking\ParkingSystem\bin\Debug\net9.0\ParkingSystem.dll
+D:\Work Space\Test_Interview\Parking System\SystemParking\ParkingSystem\bin\Debug\net9.0\ParkingSystem.pdb
+D:\Work Space\Test_Interview\Parking System\SystemParking\ParkingSystem\obj\Debug\net9.0\ParkingSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\Work Space\Test_Interview\Parking System\SystemParking\ParkingSystem\obj\Debug\net9.0\ParkingSystem.AssemblyInfoInputs.cache
+D:\Work Space\Test_Interview\Parking System\SystemParking\ParkingSystem\obj\Debug\net9.0\ParkingSystem.AssemblyInfo.vb
+D:\Work Space\Test_Interview\Parking System\SystemParking\ParkingSystem\obj\Debug\net9.0\ParkingSystem.vbproj.CoreCompileInputs.cache
+D:\Work Space\Test_Interview\Parking System\SystemParking\ParkingSystem\obj\Debug\net9.0\ParkingSystem.dll
+D:\Work Space\Test_Interview\Parking System\SystemParking\ParkingSystem\obj\Debug\net9.0\refint\ParkingSystem.dll
+D:\Work Space\Test_Interview\Parking System\SystemParking\ParkingSystem\obj\Debug\net9.0\ParkingSystem.pdb
+D:\Work Space\Test_Interview\Parking System\SystemParking\ParkingSystem\obj\Debug\net9.0\ParkingSystem.genruntimeconfig.cache
+D:\Work Space\Test_Interview\Parking System\SystemParking\ParkingSystem\obj\Debug\net9.0\ref\ParkingSystem.dll
